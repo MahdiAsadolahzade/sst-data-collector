@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جمع‌آوری دیتاست ASR بانکی</title>
+    <link rel="stylesheet" href="/static/assets/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vazirmatn@33.0.3/Vazirmatn-font-face.css">
+</head>
+<body>
+    <!-- Login Container -->
+    <div id="login-container" class="container">
+        <header>
+            <h1>ورود به سیستم</h1>
+            <p class="subtitle">نام کاربری و رمز عبور را وارد کنید.</p>
+        </header>
+        <form id="login-form" class="form">
+            <div class="input-group">
+                <label for="username">نام کاربری:</label>
+                <input type="text" id="username" placeholder="telecomsoft" required>
+            </div>
+            <div class="input-group">
+                <label for="password">رمز عبور:</label>
+                <input type="password" id="password" placeholder="telecomsoft" required>
+            </div>
+            <div class="buttons">
+                <button type="submit" class="btn btn-primary">ورود</button>
+            </div>
+            <div id="login-status" class="status"></div>
+        </form>
+    </div>
+
+  <!-- Main Container (hidden initially) -->
+<div id="main-container" class="container" hidden>
+    <!-- Toolbar -->
+    <div class="toolbar">
+        <h1>جمع‌آوری داده‌های صوتی بانکی</h1>
+        <div class="toolbar-buttons">
+            <button id="settings-btn" class="btn btn-secondary" hidden>تنظیمات</button>
+            <button id="logout-btn" class="btn btn-danger">خروج</button>
+        </div>
+    </div>
+    <p class="subtitle">یک جمله بانکی انتخاب کنید و صدای خود را ضبط کنید.</p>
+    
+    <form id="record-form" class="form">
+        <div class="input-group">
+            <label for="text-select">انتخاب جمله:</label>
+            <select id="text-select" required>
+                <option value="">-- انتخاب کنید --</option>
+            </select>
+        </div>
+        
+        <div class="buttons">
+            <button type="button" id="start-record" class="btn btn-primary">شروع ضبط</button>
+            <button type="button" id="stop-record" class="btn btn-danger" disabled>پایان ضبط و ارسال</button>
+        </div>
+        
+        <div id="status" class="status"></div>
+        <div id="progress" class="progress hidden">
+            <div class="progress-bar"></div>
+        </div>
+    </form>
+    
+    <footer>
+        <p>تعداد جملات لودشده: <span id="phrase-count">0</span></p>
+    </footer>
+</div>
+
+<!-- Admin Modal (Dialog) -->
+<div id="admin-modal" class="modal hidden">
+  <div class="modal-content">
+    <span id="close-admin" class="close">&times;</span>
+    <h2>مدیریت جملات (ادمین)</h2>
+    <form id="add-phrase-form" class="form">
+        <div class="input-group">
+            <label for="new-phrase">جمله جدید:</label>
+            <input type="text" id="new-phrase" placeholder="جمله بانکی جدید وارد کنید..." maxlength="200">
+        </div>
+        <div class="buttons">
+            <button type="submit" class="btn btn-primary">اضافه کردن</button>
+        </div>
+    </form>
+    <div class="table-container">
+        <table id="phrases-table" class="phrases-table">
+          <thead>
+            <tr>
+              <th>شماره</th>
+              <th>جمله</th>
+              <th>عملیات</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+    </div>
+    <div id="admin-status" class="status"></div>
+  </div>
+</div>
+
+
+    <script src="/static/assets/auth.js"></script>
+    <script src="/static/assets/admin.js"></script>
+    <script src="/static/assets/recorder.js"></script>
+    <script src="/static/assets/main.js"></script>
+</body>
+</html>

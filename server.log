@@ -1,0 +1,912 @@
+2025-09-09 14:48:10,241 - __main__ - INFO - Loaded 20 phrases
+2025-09-09 14:48:10,264 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.4.208:8000
+2025-09-09 14:48:10,264 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-09 14:48:10,266 - werkzeug - INFO -  * Restarting with stat
+2025-09-09 14:48:10,703 - __main__ - INFO - Loaded 20 phrases
+2025-09-09 14:48:10,719 - werkzeug - WARNING -  * Debugger is active!
+2025-09-09 14:48:10,722 - werkzeug - INFO -  * Debugger PIN: 883-441-873
+2025-09-09 14:48:23,369 - __main__ - INFO - Serving root index.html
+2025-09-09 14:48:23,428 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 14:48:23] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 14:48:23,454 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 14:48:23] "[33mGET /assets/index-Bw_K0iAY.js HTTP/1.1[0m" 404 -
+2025-09-09 14:48:23,628 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 14:48:23] "[33mGET /assets/index--8QK4Xuv.css HTTP/1.1[0m" 404 -
+2025-09-09 14:48:25,720 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 14:48:25] "[33mGET /assets/index--8QK4Xuv.css HTTP/1.1[0m" 404 -
+2025-09-09 14:48:25,736 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 14:48:25] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-09-09 15:04:49,916 - __main__ - INFO - Loaded 20 phrases
+2025-09-09 15:04:49,942 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.4.208:8000
+2025-09-09 15:04:49,943 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-09 15:04:49,944 - werkzeug - INFO -  * Restarting with stat
+2025-09-09 15:04:50,368 - __main__ - INFO - Loaded 20 phrases
+2025-09-09 15:04:50,380 - werkzeug - WARNING -  * Debugger is active!
+2025-09-09 15:04:50,383 - werkzeug - INFO -  * Debugger PIN: 883-441-873
+2025-09-09 15:04:56,223 - __main__ - INFO - Serving root index.html
+2025-09-09 15:04:56,278 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:04:56] "GET / HTTP/1.1" 200 -
+2025-09-09 15:04:56,299 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:04:56] "[33mGET /assets/index-DOEg-Toe.js HTTP/1.1[0m" 404 -
+2025-09-09 15:04:56,487 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:04:56] "[33mGET /assets/index-oWpPIQ3j.css HTTP/1.1[0m" 404 -
+2025-09-09 15:05:05,752 - __main__ - INFO - Serving root index.html
+2025-09-09 15:05:05,753 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:05:05] "GET / HTTP/1.1" 200 -
+2025-09-09 15:05:05,769 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:05:05] "[33mGET /assets/index-DOEg-Toe.js HTTP/1.1[0m" 404 -
+2025-09-09 15:05:06,002 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:05:06] "[33mGET /assets/index-oWpPIQ3j.css HTTP/1.1[0m" 404 -
+2025-09-09 15:21:31,775 - __main__ - INFO - Loaded 20 phrases
+2025-09-09 15:21:31,817 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.4.208:8000
+2025-09-09 15:21:31,817 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-09 15:21:31,819 - werkzeug - INFO -  * Restarting with stat
+2025-09-09 15:21:32,261 - __main__ - INFO - Loaded 20 phrases
+2025-09-09 15:21:32,274 - werkzeug - WARNING -  * Debugger is active!
+2025-09-09 15:21:32,278 - werkzeug - INFO -  * Debugger PIN: 883-441-873
+2025-09-09 15:23:51,099 - __main__ - INFO - Loaded 20 phrases
+2025-09-09 15:23:51,122 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.4.208:8000
+2025-09-09 15:23:51,122 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-09 15:23:51,124 - werkzeug - INFO -  * Restarting with stat
+2025-09-09 15:23:51,517 - __main__ - INFO - Loaded 20 phrases
+2025-09-09 15:23:51,529 - werkzeug - WARNING -  * Debugger is active!
+2025-09-09 15:23:51,532 - werkzeug - INFO -  * Debugger PIN: 883-441-873
+2025-09-09 15:23:54,709 - __main__ - INFO - Serving root index.html
+2025-09-09 15:23:54,762 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:23:54] "GET / HTTP/1.1" 200 -
+2025-09-09 15:23:54,777 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:23:54] "[33mGET /assets/index-DOEg-Toe.js HTTP/1.1[0m" 404 -
+2025-09-09 15:23:54,979 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:23:54] "[33mGET /assets/index-oWpPIQ3j.css HTTP/1.1[0m" 404 -
+2025-09-09 15:27:53,334 - werkzeug - INFO -  * Detected change in 'D:\\Programming\\banking-dataset-collector\\server\\main.py', reloading
+2025-09-09 15:27:53,392 - werkzeug - INFO -  * Restarting with stat
+2025-09-09 15:27:53,828 - __main__ - INFO - Loaded 20 phrases
+2025-09-09 15:28:00,117 - __main__ - INFO - Serving root index.html
+2025-09-09 15:28:00,154 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:28:00] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 15:28:00,171 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:28:00] "[33mGET /assets/index-DOEg-Toe.js HTTP/1.1[0m" 404 -
+2025-09-09 15:28:00,368 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:28:00] "[33mGET /assets/index-oWpPIQ3j.css HTTP/1.1[0m" 404 -
+2025-09-09 15:33:12,294 - __main__ - INFO - Loaded 20 phrases
+2025-09-09 15:33:12,308 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.4.208:8000
+2025-09-09 15:33:12,308 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-09 15:33:20,085 - __main__ - INFO - Serving root index.html
+2025-09-09 15:33:20,137 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:33:20] "GET / HTTP/1.1" 200 -
+2025-09-09 15:33:20,163 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:33:20] "GET /static/assets/style.css HTTP/1.1" 200 -
+2025-09-09 15:33:20,368 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:33:20] "GET /static/assets/auth.js HTTP/1.1" 200 -
+2025-09-09 15:33:20,479 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:33:20] "GET /static/assets/main.js HTTP/1.1" 200 -
+2025-09-09 15:33:20,480 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:33:20] "GET /static/assets/recorder.js HTTP/1.1" 200 -
+2025-09-09 15:33:20,482 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:33:20] "GET /static/assets/admin.js HTTP/1.1" 200 -
+2025-09-09 15:33:31,763 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 15:33:31,764 - __main__ - INFO - Fetching phrases
+2025-09-09 15:33:31,766 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:33:31] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 15:33:32,029 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 15:33:32,030 - __main__ - INFO - Fetching phrases
+2025-09-09 15:33:32,032 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:33:32] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 15:37:56,632 - __main__ - INFO - Serving root index.html
+2025-09-09 15:37:56,649 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:37:56] "GET / HTTP/1.1" 200 -
+2025-09-09 15:37:56,683 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:37:56] "GET /static/assets/style.css HTTP/1.1" 200 -
+2025-09-09 15:37:56,897 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:37:56] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 15:37:56,986 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:37:56] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 15:37:56,987 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:37:56] "GET /static/assets/admin.js HTTP/1.1" 200 -
+2025-09-09 15:37:57,003 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:37:57] "GET /static/assets/main.js HTTP/1.1" 200 -
+2025-09-09 15:37:57,313 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 15:37:57,313 - __main__ - INFO - Fetching phrases
+2025-09-09 15:37:57,314 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:37:57] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 15:38:07,182 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 15:38:07,183 - __main__ - ERROR - Error adding phrase: Phrase cannot be empty
+2025-09-09 15:38:07,183 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:38:07] "[31m[1mPOST /api/phrases HTTP/1.1[0m" 400 -
+2025-09-09 15:38:14,413 - __main__ - INFO - Serving root index.html
+2025-09-09 15:38:14,414 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:38:14] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 15:38:14,429 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:38:14] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 15:38:14,682 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:38:14] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 15:38:14,742 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:38:14] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 15:38:14,743 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:38:14] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 15:38:14,743 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:38:14] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 15:38:15,055 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 15:38:15,055 - __main__ - INFO - Fetching phrases
+2025-09-09 15:38:15,055 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:38:15] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 15:39:14,146 - __main__ - INFO - Loaded 20 phrases
+2025-09-09 15:39:14,159 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.4.208:8000
+2025-09-09 15:39:14,159 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-09 15:39:18,697 - __main__ - INFO - Serving root index.html
+2025-09-09 15:39:18,735 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:39:18] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 15:39:18,956 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:39:18] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 15:39:19,051 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:39:19] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 15:39:19,053 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:39:19] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 15:39:19,053 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:39:19] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 15:39:19,313 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:39:19] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 15:39:19,358 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 15:39:19,359 - __main__ - INFO - Fetching phrases
+2025-09-09 15:39:19,359 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:39:19] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 15:39:32,984 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 15:39:32,984 - __main__ - ERROR - Error adding phrase: Phrase cannot be empty
+2025-09-09 15:39:32,984 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:39:32] "[31m[1mPOST /api/phrases HTTP/1.1[0m" 400 -
+2025-09-09 15:39:35,126 - __main__ - INFO - Serving root index.html
+2025-09-09 15:39:35,127 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:39:35] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 15:39:35,144 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:39:35] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 15:39:35,393 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:39:35] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 15:39:35,455 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:39:35] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 15:39:35,455 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:39:35] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 15:39:35,456 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:39:35] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 15:39:35,769 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 15:39:35,769 - __main__ - INFO - Fetching phrases
+2025-09-09 15:39:35,770 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:39:35] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 15:41:16,903 - __main__ - INFO - Serving root index.html
+2025-09-09 15:41:16,904 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:41:16] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 15:41:17,169 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:41:17] "GET /static/assets/style.css HTTP/1.1" 200 -
+2025-09-09 15:41:17,216 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:41:17] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 15:41:17,219 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:41:17] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 15:41:17,237 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:41:17] "GET /static/assets/admin.js HTTP/1.1" 200 -
+2025-09-09 15:41:17,501 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:41:17] "GET /static/assets/main.js HTTP/1.1" 200 -
+2025-09-09 15:41:17,530 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 15:41:17,530 - __main__ - INFO - Fetching phrases
+2025-09-09 15:41:17,531 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:41:17] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 15:41:22,085 - __main__ - INFO - Serving root index.html
+2025-09-09 15:41:22,086 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:41:22] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 15:41:22,388 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:41:22] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 15:41:22,418 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:41:22] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 15:41:22,418 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:41:22] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 15:41:22,419 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:41:22] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 15:41:22,421 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:41:22] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 15:41:29,327 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 15:41:29,327 - __main__ - INFO - Fetching phrases
+2025-09-09 15:41:29,327 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:41:29] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 15:41:29,590 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 15:41:29,590 - __main__ - INFO - Fetching phrases
+2025-09-09 15:41:29,591 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:41:29] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 15:41:39,553 - __main__ - INFO - Serving root index.html
+2025-09-09 15:41:39,554 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:41:39] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 15:41:39,864 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:41:39] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 15:41:39,883 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:41:39] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 15:41:39,884 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:41:39] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 15:41:39,884 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:41:39] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 15:41:39,885 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:41:39] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 15:41:40,200 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 15:41:40,200 - __main__ - INFO - Fetching phrases
+2025-09-09 15:41:40,201 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:41:40] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 15:41:54,119 - __main__ - INFO - Serving root index.html
+2025-09-09 15:41:54,121 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:41:54] "GET / HTTP/1.1" 200 -
+2025-09-09 15:41:54,449 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:41:54] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 15:41:54,450 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:41:54] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 15:41:54,688 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:41:54] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 15:41:54,729 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:41:54] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 15:41:54,758 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:41:54] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 15:41:54,764 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 15:41:54,764 - __main__ - INFO - Fetching phrases
+2025-09-09 15:41:54,765 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:41:54] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 15:45:48,764 - __main__ - INFO - Serving root index.html
+2025-09-09 15:45:48,802 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:45:48] "GET / HTTP/1.1" 200 -
+2025-09-09 15:45:48,829 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:45:48] "GET /static/assets/style.css HTTP/1.1" 200 -
+2025-09-09 15:45:49,047 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:45:49] "GET /static/assets/auth.js HTTP/1.1" 200 -
+2025-09-09 15:45:49,148 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:45:49] "GET /static/assets/main.js HTTP/1.1" 200 -
+2025-09-09 15:45:49,149 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:45:49] "GET /static/assets/recorder.js HTTP/1.1" 200 -
+2025-09-09 15:45:55,239 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 15:45:55,240 - __main__ - INFO - Fetching phrases
+2025-09-09 15:45:55,240 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:45:55] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 15:45:55,504 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 15:45:55,504 - __main__ - INFO - Fetching phrases
+2025-09-09 15:45:55,505 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:45:55] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 15:45:55,550 - __main__ - INFO - Serving root index.html
+2025-09-09 15:45:55,551 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:45:55] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 15:45:55,818 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:45:55] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 15:45:55,879 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:45:55] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 15:45:55,880 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:45:55] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 15:45:55,881 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:45:55] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 15:46:02,662 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 15:46:02,662 - __main__ - INFO - Fetching phrases
+2025-09-09 15:46:02,663 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:46:02] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 15:46:02,977 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 15:46:02,978 - __main__ - INFO - Fetching phrases
+2025-09-09 15:46:02,980 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:46:02] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 15:46:03,225 - __main__ - INFO - Serving root index.html
+2025-09-09 15:46:03,226 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:46:03] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 15:46:03,311 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:46:03] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 15:46:03,559 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:46:03] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 15:46:03,559 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:46:03] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 15:46:03,560 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:46:03] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 15:46:38,033 - __main__ - INFO - Loaded 20 phrases
+2025-09-09 15:46:38,043 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.4.208:8000
+2025-09-09 15:46:38,044 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-09 15:46:45,021 - __main__ - INFO - Serving root index.html
+2025-09-09 15:46:45,059 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:46:45] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 15:46:45,274 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:46:45] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 15:46:45,372 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:46:45] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 15:46:45,372 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:46:45] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 15:46:45,638 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:46:45] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 15:46:53,001 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 15:46:53,001 - __main__ - INFO - Fetching phrases
+2025-09-09 15:46:53,001 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:46:53] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 15:46:53,308 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 15:46:53,308 - __main__ - INFO - Fetching phrases
+2025-09-09 15:46:53,308 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:46:53] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 15:46:53,571 - __main__ - INFO - Serving root index.html
+2025-09-09 15:46:53,572 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:46:53] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 15:46:53,619 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:46:53] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 15:46:53,900 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:46:53] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 15:46:53,901 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:46:53] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 15:46:53,902 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:46:53] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 15:48:01,905 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 15:48:01,906 - __main__ - INFO - Fetching phrases
+2025-09-09 15:48:01,908 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:48:01] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 15:48:02,170 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 15:48:02,171 - __main__ - INFO - Fetching phrases
+2025-09-09 15:48:02,172 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:48:02] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 15:48:02,227 - __main__ - INFO - Serving root index.html
+2025-09-09 15:48:02,229 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:48:02] "GET / HTTP/1.1" 200 -
+2025-09-09 15:48:02,513 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:48:02] "GET /static/assets/style.css HTTP/1.1" 200 -
+2025-09-09 15:48:02,557 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:48:02] "GET /static/assets/auth.js HTTP/1.1" 200 -
+2025-09-09 15:48:02,557 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:48:02] "GET /static/assets/admin.js HTTP/1.1" 200 -
+2025-09-09 15:48:02,558 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:48:02] "GET /static/assets/main.js HTTP/1.1" 200 -
+2025-09-09 15:48:02,559 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:48:02] "GET /static/assets/recorder.js HTTP/1.1" 200 -
+2025-09-09 15:48:20,200 - __main__ - INFO - Loaded 20 phrases
+2025-09-09 15:48:20,212 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.4.208:8000
+2025-09-09 15:48:20,212 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-09 15:48:26,663 - __main__ - INFO - Serving root index.html
+2025-09-09 15:48:26,696 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:48:26] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 15:48:26,907 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:48:26] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 15:48:27,016 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:48:27] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 15:48:27,017 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:48:27] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 15:48:27,280 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:48:27] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 15:48:27,281 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:48:27] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 15:48:32,012 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 15:48:32,012 - __main__ - INFO - Fetching phrases
+2025-09-09 15:48:32,013 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:48:32] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 15:48:32,333 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 15:48:32,334 - __main__ - INFO - Fetching phrases
+2025-09-09 15:48:32,336 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:48:32] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 15:50:10,607 - __main__ - INFO - Serving root index.html
+2025-09-09 15:50:10,610 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:50:10] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 15:50:10,671 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:50:10] "GET /static/assets/style.css HTTP/1.1" 200 -
+2025-09-09 15:50:10,870 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:50:10] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 15:50:10,980 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:50:10] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 15:50:10,981 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:50:10] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 15:50:10,981 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:50:10] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 15:50:11,289 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 15:50:11,289 - __main__ - INFO - Fetching phrases
+2025-09-09 15:50:11,290 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:50:11] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 15:51:02,700 - __main__ - INFO - Serving root index.html
+2025-09-09 15:51:02,701 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:51:02] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 15:51:03,013 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:51:03] "GET /static/assets/style.css HTTP/1.1" 200 -
+2025-09-09 15:51:03,052 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:51:03] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 15:51:03,053 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:51:03] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 15:51:03,054 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:51:03] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 15:51:03,055 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:51:03] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 15:51:03,363 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 15:51:03,363 - __main__ - INFO - Fetching phrases
+2025-09-09 15:51:03,363 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:51:03] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 15:51:13,871 - __main__ - INFO - Serving root index.html
+2025-09-09 15:51:13,872 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:51:13] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 15:51:14,201 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:51:14] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 15:51:14,203 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:51:14] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 15:51:14,204 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:51:14] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 15:51:14,205 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:51:14] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 15:51:14,206 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:51:14] "GET /static/assets/style.css HTTP/1.1" 200 -
+2025-09-09 15:51:14,539 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 15:51:14,539 - __main__ - INFO - Fetching phrases
+2025-09-09 15:51:14,539 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:51:14] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 15:52:59,789 - __main__ - INFO - Serving root index.html
+2025-09-09 15:52:59,820 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:52:59] "GET / HTTP/1.1" 200 -
+2025-09-09 15:52:59,844 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:52:59] "GET /static/assets/style.css HTTP/1.1" 200 -
+2025-09-09 15:53:00,052 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:53:00] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 15:53:00,150 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:53:00] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 15:53:00,151 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:53:00] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 15:53:00,153 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:53:00] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 15:53:00,474 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 15:53:00,475 - __main__ - INFO - Fetching phrases
+2025-09-09 15:53:00,475 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:53:00] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 15:53:17,034 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 15:53:17,075 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:53:17] "POST /api/phrases HTTP/1.1" 200 -
+2025-09-09 15:53:17,392 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 15:53:17,393 - __main__ - INFO - Fetching phrases
+2025-09-09 15:53:17,395 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:53:17] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 15:59:58,926 - __main__ - INFO - Serving root index.html
+2025-09-09 15:59:58,943 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:59:58] "GET / HTTP/1.1" 200 -
+2025-09-09 15:59:58,971 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:59:58] "GET /static/assets/style.css HTTP/1.1" 200 -
+2025-09-09 15:59:59,193 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:59:59] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 15:59:59,271 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:59:59] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 15:59:59,271 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:59:59] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 15:59:59,286 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 15:59:59] "GET /static/assets/main.js HTTP/1.1" 200 -
+2025-09-09 16:00:11,836 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:00:11] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:00:11,851 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:00:11] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-09-09 16:00:20,357 - __main__ - INFO - Serving root index.html
+2025-09-09 16:00:20,357 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:00:20] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:00:20,661 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:00:20] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:00:20,694 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:00:20] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:00:20,694 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:00:20] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:00:20,695 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:00:20] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-09-09 16:00:20,695 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:00:20] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:00:20,696 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:00:20] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 16:00:40,498 - __main__ - INFO - Loaded 21 phrases
+2025-09-09 16:00:40,508 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.4.208:8000
+2025-09-09 16:00:40,509 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-09 16:00:45,736 - __main__ - INFO - Serving root index.html
+2025-09-09 16:00:45,779 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:00:45] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:00:45,980 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:00:45] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:00:46,104 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:00:46] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:00:46,105 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:00:46] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:00:46,354 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:00:46] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:00:46,355 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:00:46] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 16:00:50,322 - __main__ - WARNING - Failed auth attempt: No auth
+2025-09-09 16:00:50,323 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:00:50] "[31m[1mPOST /api/phrases HTTP/1.1[0m" 401 -
+2025-09-09 16:01:09,537 - __main__ - INFO - Serving root index.html
+2025-09-09 16:01:09,539 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:01:09] "GET / HTTP/1.1" 200 -
+2025-09-09 16:01:09,803 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:01:09] "GET /static/assets/style.css HTTP/1.1" 200 -
+2025-09-09 16:01:09,850 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:01:09] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:01:09,850 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:01:09] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:01:10,122 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:01:10] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:01:10,125 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:01:10] "GET /static/assets/main.js HTTP/1.1" 200 -
+2025-09-09 16:04:10,566 - __main__ - INFO - Serving root index.html
+2025-09-09 16:04:10,601 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:04:10] "GET / HTTP/1.1" 200 -
+2025-09-09 16:04:10,626 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:04:10] "GET /static/assets/style.css HTTP/1.1" 200 -
+2025-09-09 16:04:10,816 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:04:10] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:04:10,943 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:04:10] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:04:10,945 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:04:10] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:04:10,976 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:04:10] "GET /static/assets/main.js HTTP/1.1" 200 -
+2025-09-09 16:04:24,599 - __main__ - INFO - Serving root index.html
+2025-09-09 16:04:24,599 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:04:24] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:04:24,616 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:04:24] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:04:24,853 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:04:24] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:04:24,933 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:04:24] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:04:24,934 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:04:24] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:04:24,951 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:04:24] "GET /static/assets/main.js HTTP/1.1" 200 -
+2025-09-09 16:04:40,011 - __main__ - INFO - Serving root index.html
+2025-09-09 16:04:40,018 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:04:40] "GET / HTTP/1.1" 200 -
+2025-09-09 16:04:40,040 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:04:40] "GET /static/assets/style.css HTTP/1.1" 200 -
+2025-09-09 16:04:40,256 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:04:40] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:04:40,359 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:04:40] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:04:40,361 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:04:40] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:04:40,365 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:04:40] "GET /static/assets/main.js HTTP/1.1" 200 -
+2025-09-09 16:05:35,307 - __main__ - INFO - Serving root index.html
+2025-09-09 16:05:35,345 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:05:35] "GET / HTTP/1.1" 200 -
+2025-09-09 16:05:35,374 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:05:35] "GET /static/assets/style.css HTTP/1.1" 200 -
+2025-09-09 16:05:35,553 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:05:35] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:05:35,679 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:05:35] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:05:35,681 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:05:35] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 16:05:35,681 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:05:35] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:06:04,724 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:06:04,725 - __main__ - INFO - Fetching phrases
+2025-09-09 16:06:04,726 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:06:04] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:06:04,976 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:06:04,976 - __main__ - INFO - Fetching phrases
+2025-09-09 16:06:04,976 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:06:04] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:06:13,729 - __main__ - INFO - Serving root index.html
+2025-09-09 16:06:13,730 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:06:13] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:06:14,044 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:06:14] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:06:14,061 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:06:14] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:06:14,061 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:06:14] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:06:14,061 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:06:14] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 16:06:14,062 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:06:14] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:06:14,384 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:06:14,385 - __main__ - INFO - Fetching phrases
+2025-09-09 16:06:14,385 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:06:14] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:06:48,990 - __main__ - INFO - Serving root index.html
+2025-09-09 16:06:48,996 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:06:48] "GET / HTTP/1.1" 200 -
+2025-09-09 16:06:49,034 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:06:49] "GET /static/assets/style.css HTTP/1.1" 200 -
+2025-09-09 16:06:49,257 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:06:49] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:06:49,337 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:06:49] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:06:49,339 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:06:49] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:06:49,340 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:06:49] "GET /static/assets/main.js HTTP/1.1" 200 -
+2025-09-09 16:06:49,662 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:06:49,662 - __main__ - INFO - Fetching phrases
+2025-09-09 16:06:49,663 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:06:49] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:09:17,392 - __main__ - INFO - Serving root index.html
+2025-09-09 16:09:17,408 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:09:17] "GET / HTTP/1.1" 200 -
+2025-09-09 16:09:17,440 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:09:17] "GET /static/assets/style.css HTTP/1.1" 200 -
+2025-09-09 16:09:17,677 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:09:17] "GET /static/assets/auth.js HTTP/1.1" 200 -
+2025-09-09 16:09:17,740 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:09:17] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:09:17,740 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:09:17] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 16:09:17,740 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:09:17] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:09:18,050 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:09:18,051 - __main__ - INFO - Fetching phrases
+2025-09-09 16:09:18,051 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:09:18] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:09:58,811 - __main__ - INFO - Serving root index.html
+2025-09-09 16:09:58,813 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:09:58] "GET / HTTP/1.1" 200 -
+2025-09-09 16:09:59,127 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:09:59] "GET /static/assets/style.css HTTP/1.1" 200 -
+2025-09-09 16:09:59,144 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:09:59] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:09:59,145 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:09:59] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:09:59,145 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:09:59] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 16:09:59,146 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:09:59] "GET /static/assets/auth.js HTTP/1.1" 200 -
+2025-09-09 16:09:59,467 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:09:59,467 - __main__ - INFO - Fetching phrases
+2025-09-09 16:09:59,467 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:09:59] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:11:41,253 - __main__ - INFO - Serving root index.html
+2025-09-09 16:11:41,275 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:11:41] "GET / HTTP/1.1" 200 -
+2025-09-09 16:11:41,300 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:11:41] "GET /static/assets/style.css HTTP/1.1" 200 -
+2025-09-09 16:11:41,554 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:11:41] "GET /static/assets/auth.js HTTP/1.1" 200 -
+2025-09-09 16:11:41,609 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:11:41] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:11:41,610 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:11:41] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:11:41,624 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:11:41] "GET /static/assets/main.js HTTP/1.1" 200 -
+2025-09-09 16:11:41,936 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:11:41,937 - __main__ - INFO - Fetching phrases
+2025-09-09 16:11:41,937 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:11:41] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:12:27,002 - __main__ - INFO - Serving root index.html
+2025-09-09 16:12:27,003 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:12:27] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:12:27,317 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:12:27] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:12:27,350 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:12:27] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:12:27,351 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:12:27] "GET /static/assets/admin.js HTTP/1.1" 200 -
+2025-09-09 16:12:27,352 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:12:27] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:12:27,354 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:12:27] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 16:12:27,662 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:12:27,662 - __main__ - INFO - Fetching phrases
+2025-09-09 16:12:27,663 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:12:27] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:12:47,556 - __main__ - INFO - Serving root index.html
+2025-09-09 16:12:47,557 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:12:47] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:12:47,874 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:12:47] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:12:47,884 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:12:47] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:12:47,884 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:12:47] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 16:12:47,885 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:12:47] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:12:47,886 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:12:47] "GET /static/assets/admin.js HTTP/1.1" 200 -
+2025-09-09 16:12:48,198 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:12:48,199 - __main__ - INFO - Fetching phrases
+2025-09-09 16:12:48,199 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:12:48] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:12:59,833 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:12:59,843 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:12:59] "DELETE /api/phrases/20 HTTP/1.1" 200 -
+2025-09-09 16:13:00,161 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:13:00,162 - __main__ - INFO - Fetching phrases
+2025-09-09 16:13:00,162 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:13:00] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:13:09,105 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:13:09,105 - __main__ - ERROR - Error adding phrase: Phrase cannot be empty
+2025-09-09 16:13:09,106 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:13:09] "[31m[1mPOST /api/phrases HTTP/1.1[0m" 400 -
+2025-09-09 16:16:02,071 - __main__ - INFO - Serving root index.html
+2025-09-09 16:16:02,073 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:16:02] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:16:02,094 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:16:02] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:16:02,334 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:16:02] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:16:02,412 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:16:02] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:16:02,412 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:16:02] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 16:16:02,430 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:16:02] "GET /static/assets/admin.js HTTP/1.1" 200 -
+2025-09-09 16:16:02,738 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:16:02,738 - __main__ - INFO - Fetching phrases
+2025-09-09 16:16:02,739 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:16:02] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:16:18,279 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:16:18] "[31m[1mPUT /api/phrases HTTP/1.1[0m" 405 -
+2025-09-09 16:16:22,303 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:16:22] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:16:22,319 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:16:22] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-09-09 16:16:25,403 - __main__ - INFO - Serving root index.html
+2025-09-09 16:16:25,404 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:16:25] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:16:25,717 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:16:25] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:16:25,735 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:16:25] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:16:25,736 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:16:25] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 16:16:25,736 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:16:25] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:16:25,736 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:16:25] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:16:25,737 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:16:25] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-09-09 16:16:26,060 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:16:26,061 - __main__ - INFO - Fetching phrases
+2025-09-09 16:16:26,061 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:16:26] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:16:39,938 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:16:39] "[31m[1mPUT /api/phrases HTTP/1.1[0m" 405 -
+2025-09-09 16:17:14,069 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:17:14,079 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:17:14] "DELETE /api/phrases/19 HTTP/1.1" 200 -
+2025-09-09 16:17:14,321 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:17:14,321 - __main__ - INFO - Fetching phrases
+2025-09-09 16:17:14,322 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:17:14] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:18:01,998 - __main__ - INFO - Serving root index.html
+2025-09-09 16:18:01,999 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:18:01] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:18:02,309 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:18:02] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:18:02,357 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:18:02] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-09-09 16:18:02,358 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:18:02] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:18:02,359 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:18:02] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:18:02,360 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:18:02] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 16:18:02,362 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:18:02] "GET /static/assets/admin.js HTTP/1.1" 200 -
+2025-09-09 16:18:02,680 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:18:02,681 - __main__ - INFO - Fetching phrases
+2025-09-09 16:18:02,681 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:18:02] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:20:40,491 - __main__ - INFO - Serving root index.html
+2025-09-09 16:20:40,492 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:20:40] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:20:40,517 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:20:40] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-09-09 16:20:40,756 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:20:40] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:20:40,848 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:20:40] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:20:40,849 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:20:40] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:20:40,850 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:20:40] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:20:40,870 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:20:40] "GET /static/assets/main.js HTTP/1.1" 200 -
+2025-09-09 16:20:41,178 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:20:41,179 - __main__ - INFO - Fetching phrases
+2025-09-09 16:20:41,179 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:20:41] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:20:46,288 - __main__ - INFO - Serving root index.html
+2025-09-09 16:20:46,289 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:20:46] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:20:46,610 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:20:46] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:20:46,611 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:20:46] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:20:46,621 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:20:46] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-09-09 16:20:46,621 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:20:46] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:20:46,622 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:20:46] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:20:46,622 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:20:46] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 16:20:46,936 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:20:46,936 - __main__ - INFO - Fetching phrases
+2025-09-09 16:20:46,937 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:20:46] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:20:59,611 - __main__ - INFO - Serving root index.html
+2025-09-09 16:20:59,612 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:20:59] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:20:59,930 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:20:59] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:20:59,938 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:20:59] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:20:59,941 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:20:59] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:20:59,943 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:20:59] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:20:59,945 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:20:59] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 16:20:59,946 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:20:59] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-09-09 16:21:04,782 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:21:04,783 - __main__ - INFO - Fetching phrases
+2025-09-09 16:21:04,784 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:21:04] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:21:05,044 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:21:05,045 - __main__ - INFO - Fetching phrases
+2025-09-09 16:21:05,047 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:21:05] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:21:32,090 - __main__ - INFO - Serving root index.html
+2025-09-09 16:21:32,091 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:21:32] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:21:32,405 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:21:32] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:21:32,447 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:21:32] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-09-09 16:21:32,449 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:21:32] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:21:32,450 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:21:32] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:21:32,452 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:21:32] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:21:32,473 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:21:32] "GET /static/assets/main.js HTTP/1.1" 200 -
+2025-09-09 16:21:32,791 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:21:32,792 - __main__ - INFO - Fetching phrases
+2025-09-09 16:21:32,792 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:21:32] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:22:35,747 - __main__ - INFO - Serving root index.html
+2025-09-09 16:22:35,748 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:22:35] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:22:35,769 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:22:35] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:22:36,013 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:22:36] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:22:36,092 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:22:36] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:22:36,093 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:22:36] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:22:36,094 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:22:36] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-09-09 16:22:36,111 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:22:36] "GET /static/assets/main.js HTTP/1.1" 200 -
+2025-09-09 16:22:36,419 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:22:36,419 - __main__ - INFO - Fetching phrases
+2025-09-09 16:22:36,419 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:22:36] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:22:48,636 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:22:48,642 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:22:48] "PUT /api/phrases/18 HTTP/1.1" 200 -
+2025-09-09 16:22:48,967 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:22:48,967 - __main__ - INFO - Fetching phrases
+2025-09-09 16:22:48,968 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:22:48] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:23:01,976 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:23:01,980 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:23:01] "POST /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:23:02,305 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:23:02,306 - __main__ - INFO - Fetching phrases
+2025-09-09 16:23:02,307 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:23:02] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:23:47,413 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:23:47,421 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:23:47] "[31m[1mPOST /api/upload HTTP/1.1[0m" 400 -
+2025-09-09 16:23:52,767 - __main__ - INFO - Serving root index.html
+2025-09-09 16:23:52,767 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:23:52] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:23:52,793 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:23:52] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-09-09 16:23:53,029 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:23:53] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:23:53,110 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:23:53] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:23:53,110 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:23:53] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 16:23:53,111 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:23:53] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:23:53,111 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:23:53] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:23:53,433 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:23:53,434 - __main__ - INFO - Fetching phrases
+2025-09-09 16:23:53,434 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:23:53] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:24:02,640 - __main__ - INFO - Serving root index.html
+2025-09-09 16:24:02,641 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:24:02] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:24:02,957 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:24:02] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:24:02,965 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:24:02] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:24:02,969 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:24:02] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:24:02,973 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:24:02] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:24:02,974 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:24:02] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-09-09 16:24:02,974 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:24:02] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 16:24:03,292 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:24:03,292 - __main__ - INFO - Fetching phrases
+2025-09-09 16:24:03,293 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:24:03] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:25:15,761 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:25:37,808 - __main__ - ERROR - Upload error: name 'SPEED_LEVELS' is not defined
+2025-09-09 16:25:37,808 - __main__ - ERROR - Processing error: name 'SPEED_LEVELS' is not defined
+2025-09-09 16:25:37,809 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:25:37] "[35m[1mPOST /api/upload HTTP/1.1[0m" 500 -
+2025-09-09 16:26:06,154 - __main__ - INFO - Serving root index.html
+2025-09-09 16:26:06,155 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:26:06] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:26:06,471 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:26:06] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:26:06,507 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:26:06] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-09-09 16:26:06,507 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:26:06] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:26:06,508 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:26:06] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:26:06,509 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:26:06] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 16:26:06,510 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:26:06] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:26:06,830 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:26:06,830 - __main__ - INFO - Fetching phrases
+2025-09-09 16:26:06,831 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:26:06] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:26:13,285 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:26:13,305 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:26:13] "[31m[1mPOST /api/upload HTTP/1.1[0m" 400 -
+2025-09-09 16:27:00,772 - __main__ - INFO - Serving root index.html
+2025-09-09 16:27:00,776 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:27:00] "GET / HTTP/1.1" 200 -
+2025-09-09 16:27:00,808 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:27:00] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-09-09 16:27:01,031 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:27:01] "GET /static/assets/style.css HTTP/1.1" 200 -
+2025-09-09 16:27:01,134 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:27:01] "GET /static/assets/admin.js HTTP/1.1" 200 -
+2025-09-09 16:27:01,135 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:27:01] "GET /static/assets/main.js HTTP/1.1" 200 -
+2025-09-09 16:27:01,135 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:27:01] "GET /static/assets/auth.js HTTP/1.1" 200 -
+2025-09-09 16:27:01,153 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:27:01] "GET /static/assets/recorder.js HTTP/1.1" 200 -
+2025-09-09 16:27:01,462 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:27:01,463 - __main__ - INFO - Fetching phrases
+2025-09-09 16:27:01,463 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:27:01] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:27:19,728 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:27:19,733 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:27:19] "[31m[1mPOST /api/upload HTTP/1.1[0m" 400 -
+2025-09-09 16:27:24,925 - __main__ - INFO - Serving root index.html
+2025-09-09 16:27:24,928 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:27:24] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:27:24,960 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:27:24] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-09-09 16:27:25,187 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:27:25] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:27:25,282 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:27:25] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:27:25,282 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:27:25] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:27:25,283 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:27:25] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:27:25,283 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:27:25] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 16:27:25,608 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:27:25,608 - __main__ - INFO - Fetching phrases
+2025-09-09 16:27:25,609 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:27:25] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:28:03,942 - __main__ - INFO - Serving root index.html
+2025-09-09 16:28:03,944 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:28:03] "GET / HTTP/1.1" 200 -
+2025-09-09 16:28:04,264 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:28:04] "GET /static/assets/style.css HTTP/1.1" 200 -
+2025-09-09 16:28:04,295 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:28:04] "GET /static/assets/auth.js HTTP/1.1" 200 -
+2025-09-09 16:28:04,313 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:28:04] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-09-09 16:28:04,315 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:28:04] "GET /static/assets/main.js HTTP/1.1" 200 -
+2025-09-09 16:28:04,315 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:28:04] "GET /static/assets/recorder.js HTTP/1.1" 200 -
+2025-09-09 16:28:04,315 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:28:04] "GET /static/assets/admin.js HTTP/1.1" 200 -
+2025-09-09 16:28:04,635 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:28:04,635 - __main__ - INFO - Fetching phrases
+2025-09-09 16:28:04,636 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:28:04] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:28:11,979 - __main__ - INFO - Serving root index.html
+2025-09-09 16:28:11,980 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:28:11] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:28:12,285 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:28:12] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:28:12,317 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:28:12] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:28:12,318 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:28:12] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:28:12,319 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:28:12] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:28:12,321 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:28:12] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-09-09 16:28:12,322 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:28:12] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 16:28:12,642 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:28:12,642 - __main__ - INFO - Fetching phrases
+2025-09-09 16:28:12,643 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:28:12] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:28:40,205 - __main__ - INFO - Serving root index.html
+2025-09-09 16:28:40,206 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:28:40] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:28:40,516 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:28:40] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:28:40,530 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:28:40] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:28:40,532 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:28:40] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:28:40,535 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:28:40] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:28:40,537 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:28:40] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 16:28:40,538 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:28:40] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-09-09 16:28:40,846 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:28:40,846 - __main__ - INFO - Fetching phrases
+2025-09-09 16:28:40,847 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:28:40] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:29:01,062 - __main__ - INFO - Serving root index.html
+2025-09-09 16:29:01,063 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:29:01] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:29:01,376 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:29:01] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:29:01,393 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:29:01] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:29:01,394 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:29:01] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:29:01,394 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:29:01] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:29:01,396 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:29:01] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-09-09 16:29:01,399 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:29:01] "GET /static/assets/main.js HTTP/1.1" 200 -
+2025-09-09 16:29:01,720 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:29:01,720 - __main__ - INFO - Fetching phrases
+2025-09-09 16:29:01,721 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:29:01] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:29:28,617 - __main__ - INFO - Serving root index.html
+2025-09-09 16:29:28,618 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:29:28] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:29:28,929 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:29:28] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:29:28,961 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:29:28] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:29:28,962 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:29:28] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 16:29:28,963 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:29:28] "GET /static/assets/admin.js HTTP/1.1" 200 -
+2025-09-09 16:29:28,963 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:29:28] "GET /static/assets/auth.js HTTP/1.1" 200 -
+2025-09-09 16:29:28,964 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:29:28] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-09-09 16:29:29,285 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:29:29,285 - __main__ - INFO - Fetching phrases
+2025-09-09 16:29:29,285 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:29:29] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:29:51,279 - __main__ - INFO - Serving root index.html
+2025-09-09 16:29:51,280 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:29:51] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:29:51,590 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:29:51] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:29:51,622 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:29:51] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:29:51,622 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:29:51] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:29:51,623 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:29:51] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-09-09 16:29:51,623 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:29:51] "GET /static/assets/admin.js HTTP/1.1" 200 -
+2025-09-09 16:29:51,625 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:29:51] "GET /static/assets/main.js HTTP/1.1" 200 -
+2025-09-09 16:29:51,943 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:29:51,944 - __main__ - INFO - Fetching phrases
+2025-09-09 16:29:51,944 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:29:51] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:30:18,470 - __main__ - INFO - Serving root index.html
+2025-09-09 16:30:18,471 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:30:18] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:30:18,777 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:30:18] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:30:18,810 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:30:18] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:30:18,812 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:30:18] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:30:18,818 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:30:18] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-09-09 16:30:18,819 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:30:18] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 16:30:18,840 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:30:18] "GET /static/assets/admin.js HTTP/1.1" 200 -
+2025-09-09 16:30:19,151 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:30:19,151 - __main__ - INFO - Fetching phrases
+2025-09-09 16:30:19,152 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:30:19] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:32:15,387 - __main__ - INFO - Serving root index.html
+2025-09-09 16:32:15,388 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:32:15] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:32:15,409 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:32:15] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-09-09 16:32:15,652 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:32:15] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:32:15,716 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:32:15] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:32:15,717 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:32:15] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:32:15,717 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:32:15] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 16:32:15,718 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:32:15] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:32:16,030 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:32:16,030 - __main__ - INFO - Fetching phrases
+2025-09-09 16:32:16,031 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:32:16] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:32:27,358 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:32:27,378 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:32:27] "[31m[1mPOST /api/upload HTTP/1.1[0m" 400 -
+2025-09-09 16:32:48,574 - __main__ - INFO - Serving root index.html
+2025-09-09 16:32:48,577 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:32:48] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:32:48,604 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:32:48] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-09-09 16:32:48,822 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:32:48] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:32:48,945 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:32:48] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:32:48,948 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:32:48] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:32:48,949 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:32:48] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:32:48,950 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:32:48] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 16:32:49,278 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:32:49,278 - __main__ - INFO - Fetching phrases
+2025-09-09 16:32:49,278 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:32:49] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:32:55,053 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:32:55,073 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:32:55] "[31m[1mPOST /api/upload HTTP/1.1[0m" 400 -
+2025-09-09 16:34:19,340 - __main__ - INFO - Serving root index.html
+2025-09-09 16:34:19,341 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:34:19] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:34:19,365 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:34:19] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-09-09 16:34:19,611 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:34:19] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:34:19,688 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:34:19] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:34:19,688 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:34:19] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 16:34:19,688 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:34:19] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:34:19,689 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:34:19] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:34:20,009 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:34:20,009 - __main__ - INFO - Fetching phrases
+2025-09-09 16:34:20,010 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:34:20] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:34:28,114 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:34:28,135 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:34:28] "[31m[1mPOST /api/upload HTTP/1.1[0m" 400 -
+2025-09-09 16:35:37,124 - __main__ - INFO - Loaded 20 phrases
+2025-09-09 16:35:37,147 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.4.208:8000
+2025-09-09 16:35:37,147 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-09 16:35:37,148 - werkzeug - INFO -  * Restarting with stat
+2025-09-09 16:35:37,571 - __main__ - INFO - Loaded 20 phrases
+2025-09-09 16:35:37,585 - werkzeug - WARNING -  * Debugger is active!
+2025-09-09 16:35:37,588 - werkzeug - INFO -  * Debugger PIN: 883-441-873
+2025-09-09 16:35:42,789 - __main__ - INFO - Serving root index.html
+2025-09-09 16:35:42,827 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:35:42] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:35:42,851 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:35:42] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:35:43,038 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:35:43] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:35:43,163 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:35:43] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 16:35:43,164 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:35:43] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:35:43,164 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:35:43] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:35:43,165 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:35:43] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-09-09 16:35:43,474 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:35:43,474 - __main__ - INFO - Fetching phrases
+2025-09-09 16:35:43,475 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:35:43] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:35:50,159 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:35:58,236 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:35:58] "[31m[1mPOST /api/upload HTTP/1.1[0m" 400 -
+2025-09-09 16:42:32,959 - werkzeug - INFO -  * Detected change in 'D:\\Programming\\banking-dataset-collector\\server\\main.py', reloading
+2025-09-09 16:42:33,265 - werkzeug - INFO -  * Restarting with stat
+2025-09-09 16:42:33,694 - __main__ - INFO - Loaded 20 phrases
+2025-09-09 16:42:33,707 - werkzeug - WARNING -  * Debugger is active!
+2025-09-09 16:42:33,710 - werkzeug - INFO -  * Debugger PIN: 883-441-873
+2025-09-09 16:42:35,738 - werkzeug - INFO -  * Detected change in 'D:\\Programming\\banking-dataset-collector\\server\\main.py', reloading
+2025-09-09 16:42:35,783 - werkzeug - INFO -  * Restarting with stat
+2025-09-09 16:42:38,408 - __main__ - INFO - Loaded 20 phrases
+2025-09-09 16:42:38,432 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.4.208:8000
+2025-09-09 16:42:38,432 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-09 16:42:38,434 - werkzeug - INFO -  * Restarting with stat
+2025-09-09 16:42:38,843 - __main__ - INFO - Loaded 20 phrases
+2025-09-09 16:42:38,856 - werkzeug - WARNING -  * Debugger is active!
+2025-09-09 16:42:38,859 - werkzeug - INFO -  * Debugger PIN: 883-441-873
+2025-09-09 16:42:52,282 - __main__ - INFO - Serving root index.html
+2025-09-09 16:42:52,319 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:42:52] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:42:52,344 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:42:52] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:42:52,533 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:42:52] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:42:52,668 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:42:52] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-09-09 16:42:52,673 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:42:52] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:42:52,676 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:42:52] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:42:52,679 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:42:52] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 16:42:53,000 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:42:53,000 - __main__ - INFO - Fetching phrases
+2025-09-09 16:42:53,001 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:42:53] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:43:06,196 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:43:09,352 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:43:09] "[31m[1mPOST /api/upload HTTP/1.1[0m" 400 -
+2025-09-09 16:45:41,962 - werkzeug - INFO -  * Detected change in 'D:\\Programming\\banking-dataset-collector\\server\\main.py', reloading
+2025-09-09 16:45:42,224 - werkzeug - INFO -  * Restarting with stat
+2025-09-09 16:45:42,661 - __main__ - INFO - Loaded 20 phrases
+2025-09-09 16:45:42,674 - werkzeug - WARNING -  * Debugger is active!
+2025-09-09 16:45:42,677 - werkzeug - INFO -  * Debugger PIN: 883-441-873
+2025-09-09 16:45:46,341 - __main__ - INFO - Serving root index.html
+2025-09-09 16:45:46,379 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:45:46] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:45:46,401 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:45:46] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:45:46,605 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:45:46] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:45:46,717 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:45:46] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:45:46,717 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:45:46] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-09-09 16:45:46,718 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:45:46] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:45:46,719 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:45:46] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 16:45:47,042 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:45:47,042 - __main__ - INFO - Fetching phrases
+2025-09-09 16:45:47,043 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:45:47] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:45:53,413 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:45:55,519 - __main__ - ERROR - Upload error: Error opening 'D:\\IIS_Sites\\datasets\\original.wav': System error.
+2025-09-09 16:45:55,520 - __main__ - ERROR - Processing error: Error opening 'D:\\IIS_Sites\\datasets\\original.wav': System error.
+2025-09-09 16:45:55,520 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:45:55] "[35m[1mPOST /api/upload HTTP/1.1[0m" 500 -
+2025-09-09 16:46:11,307 - werkzeug - INFO -  * Detected change in 'D:\\Programming\\banking-dataset-collector\\server\\main.py', reloading
+2025-09-09 16:46:11,523 - werkzeug - INFO -  * Restarting with stat
+2025-09-09 16:46:11,948 - __main__ - INFO - Loaded 20 phrases
+2025-09-09 16:46:11,961 - werkzeug - WARNING -  * Debugger is active!
+2025-09-09 16:46:11,964 - werkzeug - INFO -  * Debugger PIN: 883-441-873
+2025-09-09 16:47:25,727 - werkzeug - INFO -  * Detected change in 'D:\\Programming\\banking-dataset-collector\\server\\main.py', reloading
+2025-09-09 16:47:25,780 - werkzeug - INFO -  * Restarting with stat
+2025-09-09 16:47:26,213 - __main__ - INFO - Loaded 20 phrases
+2025-09-09 16:47:32,297 - __main__ - INFO - Serving root index.html
+2025-09-09 16:47:32,332 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:47:32] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:47:32,364 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:47:32] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:47:32,561 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:47:32] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:47:32,673 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:47:32] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-09-09 16:47:32,675 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:47:32] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:47:32,676 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:47:32] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:47:32,677 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:47:32] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 16:47:32,995 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:47:32,995 - __main__ - INFO - Fetching phrases
+2025-09-09 16:47:32,996 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:47:32] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:47:39,349 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:47:43,378 - __main__ - INFO - Processed audio successfully: test_local
+2025-09-09 16:47:43,386 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:47:43] "POST /api/upload HTTP/1.1" 200 -
+2025-09-09 16:50:44,306 - __main__ - INFO - Serving root index.html
+2025-09-09 16:50:44,307 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:50:44] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:50:44,327 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:50:44] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-09-09 16:50:44,557 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:50:44] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:50:44,659 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:50:44] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:50:44,661 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:50:44] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:50:44,662 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:50:44] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:50:44,663 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:50:44] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 16:50:44,974 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:50:44,974 - __main__ - INFO - Fetching phrases
+2025-09-09 16:50:44,974 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:50:44] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:54:36,001 - __main__ - INFO - Serving root index.html
+2025-09-09 16:54:36,002 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:54:36] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:54:36,029 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:54:36] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-09-09 16:54:36,257 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:54:36] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:54:36,344 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:54:36] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:54:36,344 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:54:36] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:54:36,346 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:54:36] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:54:36,347 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:54:36] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 16:54:36,656 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:54:36,656 - __main__ - INFO - Fetching phrases
+2025-09-09 16:54:36,656 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:54:36] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:54:42,643 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:54:43,869 - __main__ - INFO - Processed audio successfully: test_local
+2025-09-09 16:54:43,896 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:54:43] "POST /api/upload HTTP/1.1" 200 -
+2025-09-09 16:55:26,915 - __main__ - INFO - Loaded 20 phrases
+2025-09-09 16:55:26,936 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.4.208:8000
+2025-09-09 16:55:26,937 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-09 16:55:30,099 - __main__ - INFO - Serving root index.html
+2025-09-09 16:55:30,149 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:55:30] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:55:30,173 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:55:30] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-09-09 16:55:30,363 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:55:30] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:55:30,489 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:55:30] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:55:30,490 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:55:30] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:55:30,491 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:55:30] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:55:30,492 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:55:30] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 16:55:30,799 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:55:30,800 - __main__ - INFO - Fetching phrases
+2025-09-09 16:55:30,800 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:55:30] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:55:35,490 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:55:39,329 - __main__ - INFO - Audio and metadata saved locally: D:\Programming\banking-dataset-collector\server\uploads\2025-09-09T16-55-35
+2025-09-09 16:55:39,335 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:55:39] "POST /api/upload HTTP/1.1" 200 -
+2025-09-09 16:58:26,717 - __main__ - INFO - Loaded 20 phrases
+2025-09-09 16:58:26,717 - __main__ - ERROR - Error saving metadata: [Errno 2] No such file or directory: 'D:\\Programming\\banking-dataset-collector\\server\\dataset\\metadata.json'
+2025-09-09 16:58:26,731 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.4.208:8000
+2025-09-09 16:58:26,731 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-09 16:58:31,158 - __main__ - INFO - Serving root index.html
+2025-09-09 16:58:31,195 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:58:31] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-09 16:58:31,222 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:58:31] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-09-09 16:58:31,423 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:58:31] "[36mGET /static/assets/style.css HTTP/1.1[0m" 304 -
+2025-09-09 16:58:31,535 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:58:31] "[36mGET /static/assets/admin.js HTTP/1.1[0m" 304 -
+2025-09-09 16:58:31,536 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:58:31] "[36mGET /static/assets/recorder.js HTTP/1.1[0m" 304 -
+2025-09-09 16:58:31,537 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:58:31] "[36mGET /static/assets/auth.js HTTP/1.1[0m" 304 -
+2025-09-09 16:58:31,538 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:58:31] "[36mGET /static/assets/main.js HTTP/1.1[0m" 304 -
+2025-09-09 16:58:31,845 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:58:31,845 - __main__ - INFO - Fetching phrases
+2025-09-09 16:58:31,846 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:58:31] "GET /api/phrases HTTP/1.1" 200 -
+2025-09-09 16:58:36,962 - __main__ - INFO - Authenticated user: telecomsoft
+2025-09-09 16:58:40,496 - __main__ - INFO - Audio and metadata saved locally: D:\Programming\banking-dataset-collector\server\dataset\audio\0001_original.wav
+2025-09-09 16:58:40,500 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 16:58:40] "POST /api/upload HTTP/1.1" 200 -
